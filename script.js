@@ -290,7 +290,7 @@ function Daily(){
                 } else {out += '<div class="' + basicelement + '">Using only ' + elementamount.count + ' ' + basicelement + ' cards' + '</div>';}
                 
             
-                out += '</div><div class="end">Todays Deck!</div><button class="click" onclick="Daily()">Standard</button>'
+                out += '</div><br><div class="end">Todays Deck!</div><button class="click" onclick="Daily()">Standard</button>'
                 main.innerHTML = out
                 }
 
