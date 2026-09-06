@@ -17,7 +17,7 @@ const levelcap = [
 const champions = [
     {name: "Diao Chan", element: "Tera", img: ["diao-chan-dreaming-wish-hvn"]},
     {name: "Arisanna", element: "Astra", img: ["arisanna-master-alchemist-alc"]},
-    {name: "Lorraine", element: "Crux", img: ["lorraine-blademaster-doa1e"]},
+    {name: "Lorraine DOA", element: "Crux", img: ["lorraine-blademaster-doa1e"]},
     {name: "Tristan", element: "Umbra", img: ["tristan-hired-blade-mrc", "tristan-grim-stalker-doa1e"]},
     {name: "Jin", element: "Exia", img: ["jin-zealous-maverick-amb"]},
     {name: "Alice Chessman", element: "Norm", img: ["alice-golden-queen-dtr"]},
@@ -36,7 +36,9 @@ const champions = [
     {name: "Nico", element: "Water", img: ["nico-whiplash-allure-alc"]},
     {name: "Mordred", element: "Norm", img: ["mordred-flawless-blade-doa1e"]},
     {name: "Vanitas", element: "Wind", img: ["vanitas-convergent-ruin-alc"]},
-    {name: "Merlin Assassin", element: "Crux", img: ["merlin-amethysts-glow-ptm"]}
+    {name: "Merlin Assassin", element: "Crux", img: ["merlin-amethysts-glow-ptm"]},
+	{name: "Dante", element: "Exia", img: ["oAsszqVgNV"]},
+	{name: "Lorraine PRD", element: "Arcane", img: ["hvgvYHizP2"]}
 ]
 const championsyes3 = [
     {name: "Diao Chan", element: "Tera", img: ["diao-chan-idyll-corsage-hvn"]},
@@ -57,7 +59,9 @@ const championsyes3 = [
     {name: "Tonoris", element: "Neos", img: ["tonoris-creations-will-alc", "tonoris-genesis-aegis-alc"]},
     {name: "Merlin Assassin", element: "Crux", img: ["merlin-brilliant-vestige-ptm"]},
     {name: "Vanitas", element: "Wind", img: ["vanitas-dominus-rex-alc-alter"]},
-    {name: "Mordred", element: "Luxem", img: ["JDDkfl89HP", "8xzu4Ooj7v"]}
+    {name: "Mordred", element: "Luxem", img: ["JDDkfl89HP", "8xzu4Ooj7v"]},
+	{name: "Dante", element: "Exia", img: ["TLAWa00ShG]},
+	{name: "Lorraine PRD", element: "Arcane", img: ["WuXuRE0rl3"]}
 ]
 const championsno3 = [
     {name: "Allen", element: "Norm", img: ["allen-beast-beckoner-doa1e"]},
@@ -72,7 +76,8 @@ const relics = [
     {name: "The Looking Glass", img: "the-looking-glass-dtr1e"},
     {name: "Temporal Spectrometer", img: "temporal-spectrometer-alc"},
     {name: "Grand Crusaders Ring", img: "grand-crusaders-ring-doa1e"},
-    {name: "Lost Providence", img: "lost-providence-ptm1e"}
+    {name: "Lost Providence", img: "lost-providence-ptm1e"},
+	{name: "VelTech Presidential Card", img: "lHwv0omK7V"}
 ]
 const amount = [
     {count: "0-10", num: 0},
@@ -144,7 +149,17 @@ const lesserboon = [
     {name: "Lesser Boon of Viscosity", img: "g75wP79agk", element: "Norm"},
     {name: "Lesser Boon of Vritra", img: "OStUapi1Os", element: "Fire"},
     {name: "Lesser Boon of Zerusa", img: "SPiaBLhmqo", element: "Norm"},
-    {name: "Lesser Boon of Parvati", img: "WrXpr8VAbb", element: "Norm"}
+    {name: "Lesser Boon of Parvati", img: "WrXpr8VAbb", element: "Norm"},
+	{name: "Lesser Boon of Elysian Blood", img: "xwtgEyGO0K", element: "Norm"},
+	{name: "Lesser Boon of Flock", img: "dpnZj03hTj", element: "Norm"},
+	{name: "Lesser Boon of Fractal", img: "uGIvYtqwkU", element: "Water"},
+	{name: "Lesser Boon of Nourishment", img: "EdEkKXIQZw", element: "Norm"},
+	{name: "Lesser Boon of Permeation", img: "Q02dqYpW3l", element: "Water"},
+	{name: "Lesser Boon of Provocation", img: "zcpBkiIC9v", element: "Fire"},
+	{name: "Lesser Boon of Proxia", img: "IpARcczXHy", element: "Norm"},
+	{name: "Lesser Boon of Refuge", img: "CJuLEh3UQx", element: "Wind"},
+	{name: "Lesser Boon of Sword Saint", img: "hrAomJnoil", element: "Norm"},
+	{name: "Lesser Boon of Virelai", img: "azDYPBpHCp", element: "Norm"}
 ]
 
 const greaterboon = [
@@ -161,4 +176,8 @@ const greaterboon = [
     {name: "Greater Boon of Luxera", img: "OA6yfzn3Sm", element: "Norm"},
     {name: "Greater Boon of Parvati", img: "eILD7Asi8q", element: "Norm"},
     {name: "Greater Boon of Shou", img: "8hurTcQJwh", element: "Norm"},
+	{name: "Greater Boon of Connection", img: "t02qvmUYgQ", element: "Norm"},
+	{name: "Greater Boon of Flock", img: "bEM4DhHwX2", element: "Norm"},
+	{name: "Greater Boon of Proxia", img: "lOFYaJ0QBt", element: "Norm"},
+	{name: "Greater Boon of Rosen", img: "90vm6iUXNR", element: "Norm"}
 ]
