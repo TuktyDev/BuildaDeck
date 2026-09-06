@@ -60,7 +60,7 @@ const championsyes3 = [
     {name: "Merlin Assassin", element: "Crux", img: ["merlin-brilliant-vestige-ptm"]},
     {name: "Vanitas", element: "Wind", img: ["vanitas-dominus-rex-alc-alter"]},
     {name: "Mordred", element: "Luxem", img: ["JDDkfl89HP", "8xzu4Ooj7v"]},
-	{name: "Dante", element: "Exia", img: ["TLAWa00ShG]},
+	{name: "Dante", element: "Exia", img: ["TLAWa00ShG"]},
 	{name: "Lorraine PRD", element: "Arcane", img: ["WuXuRE0rl3"]}
 ]
 const championsno3 = [
