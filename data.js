@@ -38,7 +38,9 @@ const champions = [
     {name: "Vanitas", element: "Wind", img: ["vanitas-convergent-ruin-alc"]},
     {name: "Merlin Assassin", element: "Crux", img: ["merlin-amethysts-glow-ptm"]},
 	{name: "Dante", element: "Exia", img: ["oAsszqVgNV"]},
-	{name: "Lorraine PRD", element: "Arcane", img: ["hvgvYHizP2"]}
+	{name: "Lorraine PRD", element: "Arcane", img: ["hvgvYHizP2"]},
+	{name: "Casella", element: "Arcane", img: ["40guVvSa69"]},
+	{name: "Beatrice", element: "Neos", img: ["d8TxoP4Poz"]}
 ]
 const championsyes3 = [
     {name: "Diao Chan", element: "Tera", img: ["diao-chan-idyll-corsage-hvn"]},
@@ -61,7 +63,9 @@ const championsyes3 = [
     {name: "Vanitas", element: "Wind", img: ["vanitas-dominus-rex-alc-alter"]},
     {name: "Mordred", element: "Luxem", img: ["JDDkfl89HP", "8xzu4Ooj7v"]},
 	{name: "Dante", element: "Exia", img: ["TLAWa00ShG"]},
-	{name: "Lorraine PRD", element: "Arcane", img: ["WuXuRE0rl3"]}
+	{name: "Lorraine PRD", element: "Arcane", img: ["WuXuRE0rl3"]},
+	{name: "Casella", element: "Arcane", img: ["3A6NMna7gM"]},
+	{name: "Beatrice", element: "Neos", img: ["KSnjekqNk6"]}
 ]
 const championsno3 = [
     {name: "Allen", element: "Norm", img: ["allen-beast-beckoner-doa1e"]},
@@ -77,7 +81,8 @@ const relics = [
     {name: "Temporal Spectrometer", img: "temporal-spectrometer-alc"},
     {name: "Grand Crusaders Ring", img: "grand-crusaders-ring-doa1e"},
     {name: "Lost Providence", img: "lost-providence-ptm1e"},
-	{name: "VelTech Presidential Card", img: "lHwv0omK7V"}
+	{name: "VelTech Presidential Card", img: "lHwv0omK7V"},
+	{name: "Master Cerebral Equalizer", img: "oxQ1e2uUWD"}
 ]
 const amount = [
     {count: "0-10", num: 0},
@@ -159,7 +164,14 @@ const lesserboon = [
 	{name: "Lesser Boon of Proxia", img: "IpARcczXHy", element: "Norm"},
 	{name: "Lesser Boon of Refuge", img: "CJuLEh3UQx", element: "Wind"},
 	{name: "Lesser Boon of Sword Saint", img: "hrAomJnoil", element: "Norm"},
-	{name: "Lesser Boon of Virelai", img: "azDYPBpHCp", element: "Norm"}
+	{name: "Lesser Boon of Virelai", img: "azDYPBpHCp", element: "Norm"},
+	{name: "Lesser Boon of Cinderplanning", img: "y0djOzSpcr", element: "Fire"},
+	{name: "Lesser Boon of Faust", img: "jcqJGT5uyD", element: "Norm"},
+	{name: "Lesser Boon of Impetus", img: "PzudLjgif5", element: "Water"},
+	{name: "Lesser Boon of Incitement", img: "iLvZdsdVqM", element: "Norm"},
+	{name: "Lesser Boon of Marksmen", img: "fk9cPHzPjv", element: "Norm"},
+	{name: "Lesser Boon of Recycling", img: "VCNgWCpuGB", element: "Wind"},
+	{name: "Lesser Boon of Suited", img: "8YQnzWSGME", element: "Norm"}
 ]
 
 const greaterboon = [
@@ -179,5 +191,10 @@ const greaterboon = [
 	{name: "Greater Boon of Connection", img: "t02qvmUYgQ", element: "Norm"},
 	{name: "Greater Boon of Flock", img: "bEM4DhHwX2", element: "Norm"},
 	{name: "Greater Boon of Proxia", img: "lOFYaJ0QBt", element: "Norm"},
-	{name: "Greater Boon of Rosen", img: "90vm6iUXNR", element: "Norm"}
+	{name: "Greater Boon of Rosen", img: "90vm6iUXNR", element: "Norm"},
+	{name: "Greater Boon of Cinderplanning", img: "HjgjJhIHgk", element: "Fire"},
+	{name: "Greater Boon of Faust", img: "otyTYdFge5", element: "Norm"},
+	{name: "Greater Boon of Prospecting", img: "zg3L8GIPYc", element: "Norm"},
+	{name: "Greater Boon of Pyric Renewal", img: "ZSno1dLFxU", element: "Fire"},
+	{name: "Greater Boon of Rakko", img: "jpXgno56l1", element: "Norm"}
 ]
